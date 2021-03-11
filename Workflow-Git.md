@@ -8,4 +8,8 @@ Fonctionnement du workflow mis en place sur git hub :
 | livré | livré sur la prod |    Développer |
 | Closed | le ticket est terminé |    Développer |
 
+| Etape  | Label| Assigné |
+| :--------------- |:---------------:| -----:|
+| Description  | A Définir    |  Personne qui doit définir|
+
 Tous non respect sera puni sur le salaire du contrevenant.
