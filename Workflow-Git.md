@@ -5,7 +5,7 @@ Fonctionnement du workflow mis en place sur git hub :
 | Création  |  A faire     |  Chef de projet|
 | En cours  | En cours             |   Développer  |
 | Test  | A tester sur Dev|    Développer |
-| livré | livré sur la prod |    Développer |
+| livré | livré sur la prod |    Référent technique |
 | Closed | le ticket est terminé |    Chef de projet / Référent technique |
 
 | Etape  | Label| Assigné |
